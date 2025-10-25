@@ -1,0 +1,13 @@
+{
+    "name": "libromi-webhook-receiver",
+    "version": "1.0.0",
+    "description": "API endpoint to receive message data from Libromi.",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "dependencies": {
+        "express": "^4.19.2",
+        "body-parser": "^1.20.2"
+    }
+}
